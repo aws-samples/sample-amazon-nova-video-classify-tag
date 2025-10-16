@@ -1,0 +1,282 @@
+{
+  "Apparel & Accessories": {
+    "Clothing": {
+      "Men's Fashion": {},
+      "Women's Fashion": {},
+      "Children's Clothing": {},
+      "Sportswear & Activewear": {}
+    },
+    "Footwear": {
+      "Casual Shoes": {},
+      "Athletic Shoes": {},
+      "Formal Shoes": {},
+      "Seasonal Footwear": {}
+    }
+  },
+  "Beauty & Personal Care": {
+    "Skincare": {
+      "Face Care": {},
+      "Body Care": {},
+      "Sun Protection": {},
+      "Specialty Treatments": {}
+    },
+    "Makeup": {
+      "Face Makeup": {},
+      "Eye Makeup": {},
+      "Lip Products": {},
+      "Nail Care": {}
+    }
+  },
+  "Jewelry & Luxury Goods": {
+    "Fine Jewelry": {
+      "Diamond Jewelry": {},
+      "Gold Jewelry": {},
+      "Silver Jewelry": {},
+      "Platinum Jewelry": {}
+    },
+    "Fashion Jewelry": {
+      "Costume Jewelry": {},
+      "Beaded Jewelry": {},
+      "Ethnic & Cultural": {},
+      "Personalized Jewelry": {}
+    }
+  },
+  "Electronics": {
+    "Mobile Devices": {
+      "Smartphones": {},
+      "Tablets": {},
+      "Wearables": {},
+      "Accessories": {}
+    },
+    "Home Electronics": {
+      "TV & Audio": {},
+      "Smart Home Devices": {},
+      "Gaming Consoles": {},
+      "Small Appliances": {}
+    }
+  },
+  "Home & Living": {
+    "Furniture": {
+      "Living Room": {},
+      "Bedroom": {},
+      "Kitchen & Dining": {},
+      "Outdoor Furniture": {}
+    },
+    "Decor": {
+      "Wall Art": {},
+      "Lighting": {},
+      "Textiles": {},
+      "Seasonal Decor": {}
+    }
+  },
+  "Outdoor & Events": {
+    "Camping Gear": {
+      "Tents & Shelters": {},
+      "Sleeping Bags": {},
+      "Cooking Equipment": {},
+      "Outdoor Tools": {}
+    },
+    "Event Supplies": {
+      "Party Decorations": {},
+      "Tableware": {},
+      "Balloons & Confetti": {},
+      "Themed Events": {}
+    }
+  },
+  "Health & Wellness": {
+    "Fitness Equipment": {
+      "Cardio Machines": {},
+      "Strength Training": {},
+      "Yoga & Pilates": {},
+      "Recovery Tools": {}
+    },
+    "Supplements": {
+      "Vitamins": {},
+      "Protein Powders": {},
+      "Herbal Supplements": {},
+      "Specialty Nutrition": {}
+    }
+  },
+  "Toys & Games": {
+    "Educational Toys": {
+      "STEM Kits": {},
+      "Puzzles": {},
+      "Art & Craft": {},
+      "Musical Toys": {}
+    },
+    "Outdoor Play": {
+      "Ride-On Toys": {},
+      "Sports Equipment": {},
+      "Water Play": {},
+      "Play Structures": {}
+    }
+  },
+  "Food & Beverage": {
+    "Gourmet Foods": {
+      "Chocolates": {},
+      "Snacks": {},
+      "Organic Products": {},
+      "International Cuisine": {}
+    },
+    "Beverages": {
+      "Coffee & Tea": {},
+      "Alcoholic Drinks": {},
+      "Health Drinks": {},
+      "Soft Drinks": {}
+    }
+  },
+  "Printing & Promotional Materials": {
+    "Custom Printing": {
+      "Business Cards": {},
+      "Banners & Posters": {},
+      "Packaging Materials": {},
+      "Promotional Gifts": {}
+    },
+    "Office Supplies": {
+      "Writing Instruments": {},
+      "Stationery": {},
+      "Desk Organizers": {},
+      "Calendars & Planners": {}
+    }
+  },
+  "Digital Advertising": {
+    "Online Ads": {
+      "Social Media Ads": {},
+      "Search Engine Ads": {},
+      "Video Ads": {},
+      "Display Ads": {}
+    },
+    "Content Creation": {
+      "Graphic Design Tools": {},
+      "Video Editing Software": {},
+      "Stock Media": {},
+      "Analytics Platforms": {}
+    }
+  },
+  "Automotive": {
+    "Vehicle Accessories": {
+      "Interior Decor": {},
+      "Exterior Mods": {},
+      "Car Care": {},
+      "Tech Gadgets": {}
+    },
+    "Parts & Maintenance": {
+      "Engine Components": {},
+      "Tires & Wheels": {},
+      "Lighting Systems": {},
+      "Tools & Equipment": {}
+    }
+  },
+  "Pet Supplies": {
+    "Pet Food": {
+      "Dry Food": {},
+      "Wet Food": {},
+      "Treats": {},
+      "Special Diets": {}
+    },
+    "Toys & Accessories": {
+      "Chew Toys": {},
+      "Collars & Leashes": {},
+      "Beds & Carriers": {},
+      "Grooming Tools": {}
+    }
+  },
+  "Travel & Luggage": {
+    "Luggage": {
+      "Suitcases": {},
+      "Backpacks": {},
+      "Travel Bags": {},
+      "Specialty Luggage": {}
+    },
+    "Travel Accessories": {
+      "Travel Pillows": {},
+      "Organizers": {},
+      "Safety Gear": {},
+      "Portable Tech": {}
+    }
+  },
+  "Sports & Recreation": {
+    "Team Sports": {
+      "Soccer": {},
+      "Basketball": {},
+      "Volleyball": {},
+      "Cricket": {}
+    },
+    "Outdoor Adventures": {
+      "Hiking Gear": {},
+      "Fishing Equipment": {},
+      "Cycling": {},
+      "Winter Sports": {}
+    }
+  },
+  "Books & Media": {
+    "Books": {
+      "Fiction": {},
+      "Non-Fiction": {},
+      "Children's Books": {},
+      "Educational Materials": {}
+    },
+    "Digital Media": {
+      "E-books": {},
+      "Audiobooks": {},
+      "Online Courses": {},
+      "Streaming Services": {}
+    }
+  },
+  "Art & Collectibles": {
+    "Fine Art": {
+      "Paintings": {},
+      "Sculptures": {},
+      "Photography": {},
+      "Limited Editions": {}
+    },
+    "Antiques": {
+      "Furniture": {},
+      "Jewelry": {},
+      "Coins & Stamps": {},
+      "Vintage Clothing": {}
+    }
+  },
+  "Industrial & Scientific": {
+    "Lab Equipment": {
+      "Measuring Tools": {},
+      "Microscopes": {},
+      "Safety Gear": {},
+      "Consumables": {}
+    },
+    "Machinery": {
+      "Heavy Equipment": {},
+      "Power Tools": {},
+      "3D Printers": {},
+      "Industrial Robots": {}
+    }
+  },
+  "Baby & Kids": {
+    "Nursery": {
+      "Cribs & Bassinets": {},
+      "Baby Monitors": {},
+      "Diapering": {},
+      "Nursery Decor": {}
+    },
+    "Feeding": {
+      "Bottles & Accessories": {},
+      "High Chairs": {},
+      "Baby Food": {},
+      "Sterilizers": {}
+    }
+  },
+  "Fashion Accessories": {
+    "Bags": {
+      "Handbags": {},
+      "Backpacks": {},
+      "Wallets": {},
+      "Travel Bags": {}
+    },
+    "Watches": {
+      "Luxury Watches": {},
+      "Smartwatches": {},
+      "Sport Watches": {},
+      "Vintage Watches": {}
+    }
+  }
+}

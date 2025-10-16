@@ -1,0 +1,2 @@
+URL,S3,OutPut,DateTime
+https://<your-domain>/<path>/<filename>.mp4,s3://<your-bucket-name>/<folder>/<filename>.mp4,"Categories: Entertainment > Variety Shows > Show Updates, Behind-the-Scenes Highlights | Tags: Mr. Bean(100), Big Freeze(90), Cartoon(80), Comedy(70), Humor(60)",2025-02-17 08:31:45

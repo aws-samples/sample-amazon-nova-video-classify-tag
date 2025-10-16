@@ -1,0 +1,2 @@
+S3 URI,catetory,tags,result,new catetory,new tags,Input Tokens,Output Tokens
+"s3://<your-bucket-name>/<filename>.mp4","","","","[{""catetory1"": ""Jewelry & Luxury Goods"", ""catetory2"": ""Fine Jewelry"", ""catetory3"": [""Diamond Jewelry""], ""weight"": {""Jewelry & Luxury Goods"": 90, ""Fine Jewelry"": 85, ""Diamond Jewelry"": 80}}]","[{""tag"": ""diamond"", ""scores"": 95}, {""tag"": ""jewelry"", ""scores"": 90}, {""tag"": ""engagement"", ""scores"": 85}, {""tag"": ""wedding"", ""scores"": 80}, {""tag"": ""luxury"", ""scores"": 75}]","9676","188"

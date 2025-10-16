@@ -1,0 +1,26 @@
+sample-for-nova-video-classify-tag
+Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+This product includes software developed at
+Amazon Web Services (https://aws.amazon.com/).
+
+This software includes third party software subject to the following copyrights:
+
+Python Dependencies:
+- boto3 - Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+- pandas - Copyright (c) 2008-2011, AQR Capital Management, LLC, Lambda Foundry, Inc. and PyData Development Team
+- numpy - Copyright (c) 2005-2023, NumPy Developers
+- requests - Copyright 2019 Kenneth Reitz
+- Pillow - Copyright © 1997-2011 by Secret Labs AB, Copyright © 1995-2011 by Fredrik Lundh
+
+Java Dependencies:
+- Spring Boot - Copyright (c) 2012-2023 Pivotal, Inc.
+- AWS SDK for Java - Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+- Apache Commons CSV - Copyright 2005-2023 The Apache Software Foundation
+- Jackson - Copyright (c) 2007- Tatu Saloranta
+- Apache HttpComponents Client - Copyright 1999-2023 The Apache Software Foundation
+- SLF4J - Copyright (c) 2004-2023 QOS.ch
+- Logback - Copyright (C) 1999-2023, QOS.ch
+- Project Lombok - Copyright (C) 2009-2023 The Project Lombok Authors
+
+The licenses for these third party components are included in THIRD-PARTY-LICENSES.
